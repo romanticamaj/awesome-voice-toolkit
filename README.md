@@ -1,0 +1,168 @@
+<div align="center">
+
+# 🎙️ Awesome Voice / TTS / Audio control
+
+**Open-source TTS, voice cloning, conversion, ASR and speech enhancement.**
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-47-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--11--30-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+
+[繁體中文](README.zh-TW.md)
+
+</div>
+
+A **task-indexed, machine-readable** map of open-source tools. Every entry is verified against its source, carries license and agent-readiness facts, and is refreshed weekly from the GitHub API. Data: [`data/tools.json`](data/tools.json).
+
+> Part of **[awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh)** — the family of awesome lists curated by Gary Hsieh ([@romanticamaj](https://github.com/romanticamaj)), one shared schema and review process: 🎬 [Video & Animation](https://github.com/romanticamaj/awesome-video-toolkit) · 🌀 [UI Motion & Design Skills](https://github.com/romanticamaj/awesome-ui-motion-skills) · 🎵 [Music Generation](https://github.com/romanticamaj/awesome-music-gen-toolkit) · 🖼️ [Image Generation](https://github.com/romanticamaj/awesome-image-gen-toolkit) · 🤖 [AI Agents & Agent Infra](https://github.com/romanticamaj/awesome-agent-toolkit) · 🎛️ [Audio Dev & DAW](https://github.com/romanticamaj/awesome-audio-dev-toolkit)
+
+## Contents
+
+- [I want to…](#want)
+- [Tools by task](#by-task)
+  - [Voice](#task-voice)
+  - [Meta](#task-meta)
+- [By pipeline stage](#by-stage)
+- [Watch & deprecated](#watch)
+- [Legend](#legend)
+- [For AI agents](#agents)
+- [Contributing](#contributing)
+
+<a id="want"></a>
+## I want to…
+
+- **Voice** — [Text-to-speech](#task-voice-tts) (22) · [Zero/few-shot voice cloning](#task-voice-clone) (9) · [Voice conversion (speech/singing)](#task-voice-conversion) (2) · [Multi-speaker dialogue / podcast](#task-voice-dialogue) (3) · [Real-time voice agents](#task-voice-agent) (4)
+- **Meta** — [Other curated lists](#task-meta-collection) (1)
+
+<a id="by-task"></a>
+## Tools by task
+
+<a id="task-voice"></a>
+### Voice
+
+<a id="task-voice-tts"></a>
+#### Text-to-speech
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | app | 120.2k | 🟡 | 🤖 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. |
+| [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) 🏠 | model | 64.3k | 🟢 | — | Few-shot voice cloning & TTS — 1 minute of voice data trains a good model |
+| [VibeVoice](https://github.com/microsoft/VibeVoice) 🏠 | model | 57.6k | 🟢 | 📚 | Microsoft's long-form multi-speaker conversational speech generation |
+| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | model | 43.1k | 🟢 | 📚 | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
+| [ChatTTS](https://github.com/2noise/ChatTTS) 🏠 | model | 40.0k | 🟡 | 📚 | Generative speech model for daily dialogue (Chinese & English) |
+| [Fish Speech / OpenAudio](https://github.com/fishaudio/fish-speech) 🏠 | model | 33.9k | 🟠¹ | 📚 | SOTA open-source multilingual TTS with zero-shot voice cloning |
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) 🏠 | model | 28.2k | 🟢 | 📚 | Resemble AI's open TTS with emotion control and zero-shot cloning |
+| [IndexTTS](https://github.com/index-tts/index-tts) 🏠 | model | 25.3k | 🟠¹ | ⌨️ | bilibili's industrial-grade controllable zero-shot TTS |
+| [CosyVoice](https://github.com/QwenAudio/CosyVoice) 🏠 | model | 24.6k | 🟢 | 📚 | Multilingual large voice generation model with inference, training and deployment |
+| [Dia](https://github.com/nari-labs/dia) 🏠 👀 | model | 19.4k | 🟢 | 📚 | 1.6B TTS that generates realistic multi-speaker dialogue in one pass |
+| [VideoLingo](https://github.com/Huanshere/VideoLingo) 🏠 | app | 19.4k | 🟢 | — | Netflix-level subtitle cutting, translation, alignment and dubbing, one click |
+| [F5-TTS](https://github.com/SWivid/F5-TTS) 🏠 | model | 15.7k | 🟢 | ⌨️ | Flow-matching TTS with zero-shot cloning, fast inference |
+| [Kokoro](https://github.com/hexgrad/kokoro) 🏠 👀 | model | 10.5k | 🟢 | 📚 | 82M-parameter open-weight TTS — small, fast, good quality |
+| [higgs-audio](https://github.com/boson-ai/higgs-audio) | model | 8.4k | 🟢 | 📚 | Text-audio foundation model from Boson AI |
+| [Piper](https://github.com/OHF-Voice/piper1-gpl) 🏠 | CLI | 6.5k | 🟡 | ⌨️📚 | Fast local neural TTS (ONNX) that runs on CPU / Raspberry Pi |
+| [neutts](https://github.com/neuphonic/neutts) | model | 6.3k | ⚪ | 📚 | On-device TTS model by Neuphonic |
+| [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | library | 4.1k | 🟢 | 📚 | Converts text to speech in realtime |
+| [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) | model | 3.7k | 🟢 | 📚 | Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản thành giọng nói tiếng Việt • Text to speech tiếng Việt • TTS tiếng Việt  |
+| [yovoice](https://github.com/leemysw/yovoice) | app | 2.4k | 🟢 | 🤖 | Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees. |
+| [Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS) 🏠 | library | 2.4k | 🟡 | ⌨️📚 | Deep-learning TTS toolkit (XTTS etc.) — maintained fork, PyPI coqui-tts |
+| [breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | model | 1.8k | 🟢 | 📚 | Official PyTorch inference for Breeze TTS 2 |
+| [breeze-tts-zhtw](https://github.com/romanticamaj/breeze-tts-zhtw) 🏠 | app | 5 | 🟢 | — | Breeze TTS 2 for Traditional Chinese — voice-clone web UI, 繁→簡, auto reference transcription, Docker (upstream as submodule) |
+
+<a id="task-voice-clone"></a>
+#### Zero/few-shot voice cloning
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) 🏠 | model | 64.3k | 🟢 | — | Few-shot voice cloning & TTS — 1 minute of voice data trains a good model |
+| [OpenVoice](https://github.com/myshell-ai/OpenVoice) 🏠 👀 | model | 38.4k | 🟢 | 📚 | Instant voice cloning with tone-color transfer across languages |
+| [Fish Speech / OpenAudio](https://github.com/fishaudio/fish-speech) 🏠 | model | 33.9k | 🟠¹ | 📚 | SOTA open-source multilingual TTS with zero-shot voice cloning |
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) 🏠 | model | 28.2k | 🟢 | 📚 | Resemble AI's open TTS with emotion control and zero-shot cloning |
+| [IndexTTS](https://github.com/index-tts/index-tts) 🏠 | model | 25.3k | 🟠¹ | ⌨️ | bilibili's industrial-grade controllable zero-shot TTS |
+| [CosyVoice](https://github.com/QwenAudio/CosyVoice) 🏠 | model | 24.6k | 🟢 | 📚 | Multilingual large voice generation model with inference, training and deployment |
+| [OmniVoice](https://github.com/k2-fsa/OmniVoice) | model | 17.5k | 🟢 | 📚 | High-Quality Voice Cloning TTS for 600+ Languages |
+| [F5-TTS](https://github.com/SWivid/F5-TTS) 🏠 | model | 15.7k | 🟢 | ⌨️ | Flow-matching TTS with zero-shot cloning, fast inference |
+| [Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS) 🏠 | library | 2.4k | 🟡 | ⌨️📚 | Deep-learning TTS toolkit (XTTS etc.) — maintained fork, PyPI coqui-tts |
+
+<a id="task-voice-conversion"></a>
+#### Voice conversion (speech/singing)
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [RVC WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) 🏠 | app | 39.4k | 🟢 | — | Retrieval-based voice conversion — train a voice model from ~10 min of data |
+| [Applio](https://github.com/IAHispano/Applio) | app | 4.1k | 🟢 | — | A simple, high-quality voice conversion tool focused on ease of use and performance. |
+
+<a id="task-voice-dialogue"></a>
+#### Multi-speaker dialogue / podcast
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [VibeVoice](https://github.com/microsoft/VibeVoice) 🏠 | model | 57.6k | 🟢 | 📚 | Microsoft's long-form multi-speaker conversational speech generation |
+| [ChatTTS](https://github.com/2noise/ChatTTS) 🏠 | model | 40.0k | 🟡 | 📚 | Generative speech model for daily dialogue (Chinese & English) |
+| [Dia](https://github.com/nari-labs/dia) 🏠 👀 | model | 19.4k | 🟢 | 📚 | 1.6B TTS that generates realistic multi-speaker dialogue in one pass |
+
+<a id="task-voice-agent"></a>
+#### Real-time voice agents
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [LiveKit Agents](https://github.com/livekit/agents) | framework | 15.4k | 🟢 | 📚 | A framework for building realtime voice AI agents 🤖🎙️📹  |
+| [ten-framework](https://github.com/TEN-framework/ten-framework) | framework | 11.2k | ⚪ | 📚 |  Open-source framework for conversational voice AI agents |
+| [qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) | framework | 3.3k | 🟢 | 📚 | A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents |
+| [parlor](https://github.com/fikrikarim/parlor) | app | 2.1k | 🟢 | — | On-device, real-time multimodal AI with features similar to GPT-Live |
+
+<a id="task-meta"></a>
+### Meta
+
+<a id="task-meta-collection"></a>
+#### Other curated lists
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [awesome-ai-voice](https://github.com/wildminder/awesome-ai-voice) | list | 572 | 🟢 | — | List of open-source TTS, voice cloning, and music generation models |
+
+<a id="by-stage"></a>
+## By pipeline stage
+
+| Stage | Tools |
+|---|---|
+| Synthesize | [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) · [VibeVoice](https://github.com/microsoft/VibeVoice) · [ChatTTS](https://github.com/2noise/ChatTTS) · [Fish Speech / OpenAudio](https://github.com/fishaudio/fish-speech) · [Chatterbox](https://github.com/resemble-ai/chatterbox) · [IndexTTS](https://github.com/index-tts/index-tts) · [CosyVoice](https://github.com/QwenAudio/CosyVoice) · [Dia](https://github.com/nari-labs/dia) · [F5-TTS](https://github.com/SWivid/F5-TTS) · [Kokoro](https://github.com/hexgrad/kokoro) · [Piper](https://github.com/OHF-Voice/piper1-gpl) · [Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS) |
+| Convert / clone | [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) · [RVC WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) · [OpenVoice](https://github.com/myshell-ai/OpenVoice) |
+
+<a id="watch"></a>
+## Watch & deprecated
+
+| Tool | Status | Why |
+|---|---|---|
+| [Bark](https://github.com/suno-ai/bark) | ⛔ deprecated | no push for 833 days |
+| [Dia](https://github.com/nari-labs/dia) | 👀 watch | no push for 376 days |
+| [Kokoro](https://github.com/hexgrad/kokoro) | 👀 watch | no push for 481 days |
+| [OpenVoice](https://github.com/myshell-ai/OpenVoice) | 👀 watch | no push for 590 days |
+
+<a id="legend"></a>
+## Legend
+
+- **Agent:** 🤖 ships agent skill(s) · 🔌 MCP server · ⌨️ CLI · 📚 library / API · 🧩 plugin manifest (Claude / Codex / Cursor)
+- **License:** 🟢 permissive / public domain · 🟡 copyleft (GPL/AGPL/MPL) · 🟠 custom: source-available, model licence or mixed — read terms · ⚪ not stated · ¹ commercial use conditional
+- **Status:** 👀 watch · 💤 no push in 12+ months · 🗄️ archived · ⛔ deprecated (kept for reference)
+- **Curator verdict:** 🏛 official (by the tool's authors) · 🎯 differentiated · ⚖️ borderline
+- 🏠 made by the list maintainer (Gary Hsieh) · ⭐ GitHub stars, refreshed weekly · 🤗 Hugging Face-hosted
+
+<a id="agents"></a>
+## For AI agents
+
+The whole list is one JSON file — point your agent at it instead of scraping this page.
+
+```bash
+curl -sL https://raw.githubusercontent.com/romanticamaj/awesome-voice-toolkit/main/data/tools.json | jq '.tools[] | select(.tasks[] == "voice.tts") | {name, url, install, agent_score}'
+```
+
+Schema: [`schema/v3/tools.schema.json`](https://github.com/romanticamaj/awesome-hub-gh/blob/main/schema/v3/tools.schema.json) · Every entry has `tasks`, `interfaces`, `license.class`, `agent` and `usage` fields.
+
+<a id="contributing"></a>
+## Contributing
+
+New tool? Open a [**New tool** issue](https://github.com/romanticamaj/awesome-hub-gh/issues/new?template=new-tool.yml) in the hub repo (pick list `voice`). A bot queues it and a human approves every addition and removal in the weekly review — see [GOVERNANCE.md](https://github.com/romanticamaj/awesome-hub-gh/blob/main/GOVERNANCE.md) and [CONTRIBUTING.md](https://github.com/romanticamaj/awesome-hub-gh/blob/main/CONTRIBUTING.md).
+
+## License
+
+List data and text: [CC0-1.0](LICENSE). Each listed project has its own license — check before use.
+
+<sub>Generated by `scripts/generate.py` from `data/` on 2026-11-30. Do not edit by hand.</sub>
