@@ -4,7 +4,7 @@
 
 **Open-source TTS, voice cloning, conversion, ASR and speech enhancement.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-47-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--11--30-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-57-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -29,7 +29,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 <a id="want"></a>
 ## I want to…
 
-- **Voice** — [Text-to-speech](#task-voice-tts) (22) · [Zero/few-shot voice cloning](#task-voice-clone) (9) · [Voice conversion (speech/singing)](#task-voice-conversion) (2) · [Multi-speaker dialogue / podcast](#task-voice-dialogue) (3) · [Real-time voice agents](#task-voice-agent) (4)
+- **Voice** — [Text-to-speech](#task-voice-tts) (25) · [Zero/few-shot voice cloning](#task-voice-clone) (11) · [Voice conversion (speech/singing)](#task-voice-conversion) (2) · [Multi-speaker dialogue / podcast](#task-voice-dialogue) (3) · [Real-time voice agents](#task-voice-agent) (6)
 - **Meta** — [Other curated lists](#task-meta-collection) (1)
 
 <a id="by-task"></a>
@@ -59,12 +59,15 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [higgs-audio](https://github.com/boson-ai/higgs-audio) | model | 8.4k | 🟢 | 📚 | Text-audio foundation model from Boson AI |
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) 🏠 | CLI | 6.5k | 🟡 | ⌨️📚 | Fast local neural TTS (ONNX) that runs on CPU / Raspberry Pi |
 | [neutts](https://github.com/neuphonic/neutts) | model | 6.3k | ⚪ | 📚 | On-device TTS model by Neuphonic |
+| [audio.cpp](https://github.com/0xShug0/audio.cpp) | framework | 4.9k | 🟢 | ⌨️📚 | All-in-one pure C++ inference engine for audio models powered by ggml, supporting TTS, voice cloning, ASR, and multi-model recipes. |
 | [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | library | 4.1k | 🟢 | 📚 | Converts text to speech in realtime |
 | [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) | model | 3.7k | 🟢 | 📚 | Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản thành giọng nói tiếng Việt • Text to speech tiếng Việt • TTS tiếng Việt  |
 | [yovoice](https://github.com/leemysw/yovoice) | app | 2.4k | 🟢 | 🤖 | Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees. |
 | [Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS) 🏠 | library | 2.4k | 🟡 | ⌨️📚 | Deep-learning TTS toolkit (XTTS etc.) — maintained fork, PyPI coqui-tts |
 | [breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | model | 1.8k | 🟢 | 📚 | Official PyTorch inference for Breeze TTS 2 |
+| [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) | CLI | 227 | 🟢 | ⌨️📚 | Pure C++ GGUF runtime for Breeze TTS 2 (bilingual English and Mandarin) with voice design and cloning; runs on NVIDIA/AMD/Intel via Vulkan without Python. |
 | [breeze-tts-zhtw](https://github.com/romanticamaj/breeze-tts-zhtw) 🏠 | app | 5 | 🟢 | — | Breeze TTS 2 for Traditional Chinese — voice-clone web UI, 繁→簡, auto reference transcription, Docker (upstream as submodule) |
+| [BlueMagpie-TTS V2 (藍鵲)](https://github.com/OpenFormosa/BlueMagpie-TTS-v2) | model | 4 | 🟢 | ⌨️📚 | Open-source TTS for Taiwan Mandarin, Mandarin–English code-switching, and Taiwanese Hokkien (Taigi) with inline control over pronunciation (Tâi-lô), duration, pauses, and stress. |
 
 <a id="task-voice-clone"></a>
 #### Zero/few-shot voice cloning
@@ -79,7 +82,9 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [CosyVoice](https://github.com/QwenAudio/CosyVoice) 🏠 | model | 24.6k | 🟢 | 📚 | Multilingual large voice generation model with inference, training and deployment |
 | [OmniVoice](https://github.com/k2-fsa/OmniVoice) | model | 17.5k | 🟢 | 📚 | High-Quality Voice Cloning TTS for 600+ Languages |
 | [F5-TTS](https://github.com/SWivid/F5-TTS) 🏠 | model | 15.7k | 🟢 | ⌨️ | Flow-matching TTS with zero-shot cloning, fast inference |
+| [audio.cpp](https://github.com/0xShug0/audio.cpp) | framework | 4.9k | 🟢 | ⌨️📚 | All-in-one pure C++ inference engine for audio models powered by ggml, supporting TTS, voice cloning, ASR, and multi-model recipes. |
 | [Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS) 🏠 | library | 2.4k | 🟡 | ⌨️📚 | Deep-learning TTS toolkit (XTTS etc.) — maintained fork, PyPI coqui-tts |
+| [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) | CLI | 227 | 🟢 | ⌨️📚 | Pure C++ GGUF runtime for Breeze TTS 2 (bilingual English and Mandarin) with voice design and cloning; runs on NVIDIA/AMD/Intel via Vulkan without Python. |
 
 <a id="task-voice-conversion"></a>
 #### Voice conversion (speech/singing)
@@ -107,6 +112,8 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [ten-framework](https://github.com/TEN-framework/ten-framework) | framework | 11.2k | ⚪ | 📚 |  Open-source framework for conversational voice AI agents |
 | [qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) | framework | 3.3k | 🟢 | 📚 | A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents |
 | [parlor](https://github.com/fikrikarim/parlor) | app | 2.1k | 🟢 | — | On-device, real-time multimodal AI with features similar to GPT-Live |
+| [Haru](https://github.com/higurashi-ai/Haru) | model | 1.5k | 🟢 | 📚 | Low-latency, multilingual, full-duplex spoken dialogue foundation model (Haru-4B, 133 ms frames). |
+| [AmphionLive](https://github.com/AmphionTeam/AmphionLive) | framework | 360 | 🟢 | ⌨️📚 | Open-source full-duplex voice interaction agent (models, data, and harness) that calls tools while speaking and integrates with Claude Code, Codex CLI, and Pi. |
 
 <a id="task-meta"></a>
 ### Meta
@@ -165,4 +172,4 @@ New tool? Open a [**New tool** issue](https://github.com/romanticamaj/awesome-hu
 
 List data and text: [CC0-1.0](LICENSE). Each listed project has its own license — check before use.
 
-<sub>Generated by `scripts/generate.py` from `data/` on 2026-11-30. Do not edit by hand.</sub>
+<sub>Generated by `scripts/generate.py` from `data/` on 2026-12-07. Do not edit by hand.</sub>
