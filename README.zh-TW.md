@@ -4,7 +4,7 @@
 
 **開源的語音合成、聲音複製、變聲、語音辨識與人聲增強**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-57-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-64-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -29,7 +29,7 @@
 <a id="want"></a>
 ## 我想要…
 
-- **聲音** — [語音合成（TTS）](#task-voice-tts) (25) · [聲音複製](#task-voice-clone) (11) · [變聲（說話／歌聲）](#task-voice-conversion) (2) · [多人對話／Podcast](#task-voice-dialogue) (3) · [即時語音 agent](#task-voice-agent) (6)
+- **聲音** — [語音合成（TTS）](#task-voice-tts) (28) · [聲音複製](#task-voice-clone) (14) · [變聲（說話／歌聲）](#task-voice-conversion) (2) · [多人對話／Podcast](#task-voice-dialogue) (4) · [即時語音 agent](#task-voice-agent) (6)
 - **其他清單** — [其他精選清單](#task-meta-collection) (1)
 
 <a id="by-task"></a>
@@ -66,8 +66,11 @@
 | [Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS) 🏠 | 函式庫 | 2.4k | 🟡 | ⌨️📚 | 深度學習 TTS 工具包（含 XTTS），持續維護的分支 |
 | [breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | 模型 | 1.8k | 🟢 | 📚 | Breeze TTS 2 官方 PyTorch 推論碼 |
 | [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) | CLI | 227 | 🟢 | ⌨️📚 | 免 Python 的 Breeze TTS 2 純 C++ GGUF 推論引擎（英中雙語、支援聲音設計與複製），透過 Vulkan 跑各家顯卡 |
+| [Reverb-TTS](https://github.com/software-mansion-labs/Reverb-TTS) | 模型 | 137 | 🟠¹ | 📚 | 輕量 297M TTS，用 3–10 秒語音即可 zero-shot 複製聲音，支援 7 種語言，為邊緣裝置最佳化（程式 Apache-2.0，權重 CC BY-NC 4.0） |
+| [Glassvoice](https://github.com/nicholaslocascio/glassvoice) | 模型 | 78 | 🟢 | 📚 | 用 3D 解剖級聲道物理模擬發聲的 TTS，由肌肉與 350 萬參數神經運動網路驅動，可在瀏覽器以 WebAssembly 本機執行 |
 | [breeze-tts-zhtw](https://github.com/romanticamaj/breeze-tts-zhtw) 🏠 | 應用程式 | 5 | 🟢 | — | 繁中版 Breeze TTS 2：聲音複製網頁介面、繁→簡、自動轉錄參考音、Docker（Gary 製作） |
 | [BlueMagpie-TTS V2 (藍鵲)](https://github.com/OpenFormosa/BlueMagpie-TTS-v2) | 模型 | 4 | 🟢 | ⌨️📚 | OpenFormosa 藍鵲 V2：會說台語、台灣華語與中英夾雜的開源 TTS，讀音（台羅）、秒數、停頓與重音都可直接寫在文字裡 |
+| [taiwanese-hokkien-tts](https://github.com/terry990824-arch/taiwanese-hokkien-tts) | 模型 | 0 | 🟠 | 📚 | 實驗性第一版臺灣台語 TTS：以 GPT-SoVITS 為骨幹，加上台語文字前端（程式 MIT，釋出權重 CC BY-SA 4.0） |
 
 <a id="task-voice-clone"></a>
 #### 聲音複製
@@ -84,7 +87,10 @@
 | [F5-TTS](https://github.com/SWivid/F5-TTS) 🏠 | 模型 | 15.7k | 🟢 | ⌨️ | Flow matching TTS，零樣本複製、推論快 |
 | [audio.cpp](https://github.com/0xShug0/audio.cpp) | 框架 | 4.9k | 🟢 | ⌨️📚 | 純 C++／ggml 打造的多合一音訊模型推論引擎，支援多種 TTS、聲音複製、ASR 與多模型組合 |
 | [Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS) 🏠 | 函式庫 | 2.4k | 🟡 | ⌨️📚 | 深度學習 TTS 工具包（含 XTTS），持續維護的分支 |
+| [HachiMic](https://github.com/Hajimi0721owo/HachiMic) | 應用程式 | 366 | 🟢 | ⌨️ | 給 AI agent 用的本地聲音工作室：音色複製、逐句配音與即時語音對話（Mac MLX／Windows CUDA），附網頁介面與 agent 指令列 |
 | [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) | CLI | 227 | 🟢 | ⌨️📚 | 免 Python 的 Breeze TTS 2 純 C++ GGUF 推論引擎（英中雙語、支援聲音設計與複製），透過 Vulkan 跑各家顯卡 |
+| [Reverb-TTS](https://github.com/software-mansion-labs/Reverb-TTS) | 模型 | 137 | 🟠¹ | 📚 | 輕量 297M TTS，用 3–10 秒語音即可 zero-shot 複製聲音，支援 7 種語言，為邊緣裝置最佳化（程式 Apache-2.0，權重 CC BY-NC 4.0） |
+| [Voice Studio](https://github.com/nasa8x/voice-studio) | 應用程式 | 115 | 🟢 | 🔌📚 | 本地優先的開源 ElevenLabs 替代品：聲音複製、文字設計角色聲線、影片配音、有聲書、長音檔轉錄，附 OpenAI 相容 REST API 與原生 MCP server |
 
 <a id="task-voice-conversion"></a>
 #### 變聲（說話／歌聲）
@@ -102,6 +108,7 @@
 | [VibeVoice](https://github.com/microsoft/VibeVoice) 🏠 | 模型 | 57.6k | 🟢 | 📚 | 微軟長篇多人對話語音生成 |
 | [ChatTTS](https://github.com/2noise/ChatTTS) 🏠 | 模型 | 40.0k | 🟡 | 📚 | 日常對話語音生成模型（中英） |
 | [Dia](https://github.com/nari-labs/dia) 🏠 👀 | 模型 | 19.4k | 🟢 | 📚 | 一次生成多人對話的 1.6B TTS |
+| [LiquidLilly-stack](https://github.com/mahiatlinux/LiquidLilly-stack) | 框架 | 209 | 🟢 | 📚 | 本機全雙工語音通話 stack（LiquidLilly）：可中途插話、邊聽邊說；含瀏覽器用戶端、推論與 INT8 量化程式（v1 仍屬實驗性） |
 
 <a id="task-voice-agent"></a>
 #### 即時語音 agent

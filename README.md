@@ -4,7 +4,7 @@
 
 **Open-source TTS, voice cloning, conversion, ASR and speech enhancement.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-57-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-64-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -29,7 +29,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 <a id="want"></a>
 ## I want to…
 
-- **Voice** — [Text-to-speech](#task-voice-tts) (25) · [Zero/few-shot voice cloning](#task-voice-clone) (11) · [Voice conversion (speech/singing)](#task-voice-conversion) (2) · [Multi-speaker dialogue / podcast](#task-voice-dialogue) (3) · [Real-time voice agents](#task-voice-agent) (6)
+- **Voice** — [Text-to-speech](#task-voice-tts) (28) · [Zero/few-shot voice cloning](#task-voice-clone) (14) · [Voice conversion (speech/singing)](#task-voice-conversion) (2) · [Multi-speaker dialogue / podcast](#task-voice-dialogue) (4) · [Real-time voice agents](#task-voice-agent) (6)
 - **Meta** — [Other curated lists](#task-meta-collection) (1)
 
 <a id="by-task"></a>
@@ -66,8 +66,11 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS) 🏠 | library | 2.4k | 🟡 | ⌨️📚 | Deep-learning TTS toolkit (XTTS etc.) — maintained fork, PyPI coqui-tts |
 | [breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | model | 1.8k | 🟢 | 📚 | Official PyTorch inference for Breeze TTS 2 |
 | [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) | CLI | 227 | 🟢 | ⌨️📚 | Pure C++ GGUF runtime for Breeze TTS 2 (bilingual English and Mandarin) with voice design and cloning; runs on NVIDIA/AMD/Intel via Vulkan without Python. |
+| [Reverb-TTS](https://github.com/software-mansion-labs/Reverb-TTS) | model | 137 | 🟠¹ | 📚 | Lightweight 297M TTS with zero-shot voice cloning from 3-10 s of speech, 7 languages, built for edge devices (code Apache-2.0, weights CC BY-NC 4.0) |
+| [Glassvoice](https://github.com/nicholaslocascio/glassvoice) | model | 78 | 🟢 | 📚 | TTS from a 3D anatomically accurate vocal-tract simulation driven by muscles and a 3.5M-parameter neural motor network; runs locally in the browser via WebAssembly |
 | [breeze-tts-zhtw](https://github.com/romanticamaj/breeze-tts-zhtw) 🏠 | app | 5 | 🟢 | — | Breeze TTS 2 for Traditional Chinese — voice-clone web UI, 繁→簡, auto reference transcription, Docker (upstream as submodule) |
 | [BlueMagpie-TTS V2 (藍鵲)](https://github.com/OpenFormosa/BlueMagpie-TTS-v2) | model | 4 | 🟢 | ⌨️📚 | Open-source TTS for Taiwan Mandarin, Mandarin–English code-switching, and Taiwanese Hokkien (Taigi) with inline control over pronunciation (Tâi-lô), duration, pauses, and stress. |
+| [taiwanese-hokkien-tts](https://github.com/terry990824-arch/taiwanese-hokkien-tts) | model | 0 | 🟠 | 📚 | Experimental v1 Taiwanese Hokkien TTS built on GPT-SoVITS with a Taiwanese Hokkien text frontend (code MIT, released weights CC BY-SA 4.0) |
 
 <a id="task-voice-clone"></a>
 #### Zero/few-shot voice cloning
@@ -84,7 +87,10 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [F5-TTS](https://github.com/SWivid/F5-TTS) 🏠 | model | 15.7k | 🟢 | ⌨️ | Flow-matching TTS with zero-shot cloning, fast inference |
 | [audio.cpp](https://github.com/0xShug0/audio.cpp) | framework | 4.9k | 🟢 | ⌨️📚 | All-in-one pure C++ inference engine for audio models powered by ggml, supporting TTS, voice cloning, ASR, and multi-model recipes. |
 | [Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS) 🏠 | library | 2.4k | 🟡 | ⌨️📚 | Deep-learning TTS toolkit (XTTS etc.) — maintained fork, PyPI coqui-tts |
+| [HachiMic](https://github.com/Hajimi0721owo/HachiMic) | app | 366 | 🟢 | ⌨️ | Local voice studio for AI agents: voice cloning, line-by-line dubbing and real-time voice chat (Mac MLX / Windows CUDA), with a web UI and agent CLI |
 | [Breeze-TTS-2.cpp](https://github.com/HoppouAI/Breeze-TTS-2.cpp) | CLI | 227 | 🟢 | ⌨️📚 | Pure C++ GGUF runtime for Breeze TTS 2 (bilingual English and Mandarin) with voice design and cloning; runs on NVIDIA/AMD/Intel via Vulkan without Python. |
+| [Reverb-TTS](https://github.com/software-mansion-labs/Reverb-TTS) | model | 137 | 🟠¹ | 📚 | Lightweight 297M TTS with zero-shot voice cloning from 3-10 s of speech, 7 languages, built for edge devices (code Apache-2.0, weights CC BY-NC 4.0) |
+| [Voice Studio](https://github.com/nasa8x/voice-studio) | app | 115 | 🟢 | 🔌📚 | Local-first open-source ElevenLabs alternative: voice cloning, personas from text, dubbing, audiobooks, long-form transcription, OpenAI-compatible REST API and native MCP server |
 
 <a id="task-voice-conversion"></a>
 #### Voice conversion (speech/singing)
@@ -102,6 +108,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [VibeVoice](https://github.com/microsoft/VibeVoice) 🏠 | model | 57.6k | 🟢 | 📚 | Microsoft's long-form multi-speaker conversational speech generation |
 | [ChatTTS](https://github.com/2noise/ChatTTS) 🏠 | model | 40.0k | 🟡 | 📚 | Generative speech model for daily dialogue (Chinese & English) |
 | [Dia](https://github.com/nari-labs/dia) 🏠 👀 | model | 19.4k | 🟢 | 📚 | 1.6B TTS that generates realistic multi-speaker dialogue in one pass |
+| [LiquidLilly-stack](https://github.com/mahiatlinux/LiquidLilly-stack) | framework | 209 | 🟢 | 📚 | Stack for local full-duplex speech-to-speech calls with LiquidLilly: interrupt mid-sentence or keep talking while it answers; browser client, inference and INT8 quantization (v1 experimental) |
 
 <a id="task-voice-agent"></a>
 #### Real-time voice agents

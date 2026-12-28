@@ -4687,6 +4687,506 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/higurashi-ai/Haru"
+  },
+  {
+   "id": "reverb-tts",
+   "name": "Reverb-TTS",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/software-mansion-labs/Reverb-TTS"
+   },
+   "summary": {
+    "en": "Lightweight 297M TTS with zero-shot voice cloning from 3-10 s of speech, 7 languages, built for edge devices (code Apache-2.0, weights CC BY-NC 4.0)",
+    "zh-TW": "輕量 297M TTS，用 3–10 秒語音即可 zero-shot 複製聲音，支援 7 種語言，為邊緣裝置最佳化（程式 Apache-2.0，權重 CC BY-NC 4.0）"
+   },
+   "tasks": [
+    "voice.clone",
+    "voice.tts"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0 (code) + CC BY-NC 4.0 (weights)",
+    "class": "mixed",
+    "commercial_use": "conditional",
+    "note": "Code is Apache-2.0; model weights are CC BY-NC 4.0 (non-commercial)."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 137,
+    "last_push": "2026-11-24",
+    "created_at": "2026-11-06",
+    "latest_release": "v1.0.1",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "A research project focused on developing a lightweight neural voice cloning and speech synthesis system, optimized for deployment on edge devices."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/software-mansion-labs/Reverb-TTS",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/software-mansion-labs/Reverb-TTS"
+  },
+  {
+   "id": "hachimic",
+   "name": "HachiMic",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/Hajimi0721owo/HachiMic"
+   },
+   "summary": {
+    "en": "Local voice studio for AI agents: voice cloning, line-by-line dubbing and real-time voice chat (Mac MLX / Windows CUDA), with a web UI and agent CLI",
+    "zh-TW": "給 AI agent 用的本地聲音工作室：音色複製、逐句配音與即時語音對話（Mac MLX／Windows CUDA），附網頁介面與 agent 指令列"
+   },
+   "tasks": [
+    "voice.clone"
+   ],
+   "interfaces": [
+    "web-app",
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 366,
+    "last_push": "2026-12-27",
+    "created_at": "2026-12-20",
+    "latest_release": "v0.4.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Hajimi0721owo/HachiMic",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/Hajimi0721owo/HachiMic"
+  },
+  {
+   "id": "voice-studio-nasa8x",
+   "name": "Voice Studio",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/nasa8x/voice-studio"
+   },
+   "summary": {
+    "en": "Local-first open-source ElevenLabs alternative: voice cloning, personas from text, dubbing, audiobooks, long-form transcription, OpenAI-compatible REST API and native MCP server",
+    "zh-TW": "本地優先的開源 ElevenLabs 替代品：聲音複製、文字設計角色聲線、影片配音、有聲書、長音檔轉錄，附 OpenAI 相容 REST API 與原生 MCP server"
+   },
+   "tasks": [
+    "voice.clone"
+   ],
+   "interfaces": [
+    "desktop-app",
+    "http-api",
+    "mcp"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 115,
+    "last_push": "2026-12-26",
+    "created_at": "2026-12-14",
+    "latest_release": "v1.1.3",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "Apache-2.0",
+    "description": "The Open-Source, Local-First Alternative to ElevenLabs. Clone voices, design personas from text, dub videos, produce chaptered audiobooks, transcribe 2+ hour media, and run any Hugging Face voice model privately on your own hardware — with an OpenAI-compatible REST API and native MCP server built in."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/nasa8x/voice-studio",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/nasa8x/voice-studio"
+  },
+  {
+   "id": "taiwan-tongues-asr-ce",
+   "name": "Taiwan Tongues ASR CE",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
+   },
+   "summary": {
+    "en": "Open ASR for Taiwan's languages: Mandarin, Taiwanese Hokkien, Hakka and English, with training/fine-tuning scripts and offline + streaming API services",
+    "zh-TW": "台灣多元語言開源語音辨識：國語、台語、客語與英語，附訓練／微調流程與離線、即時 API 服務"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "library",
+    "http-api"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 128,
+    "last_push": "2026-12-18",
+    "created_at": "2025-10-01",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Taiwan Tongues ASR CE 是一個開源語音辨識（Automatic Speech Recognition, ASR）模型專案，專為台灣多元語言環境設計。 本模型支援 國語、台語、客語與英語，提供本地多語混合語音辨識，讓開發者與資訊服務業者可運用此開源模型進行 ASR 模型訓練、微調與發展在地化應用，以低成本、高效率進行 ASR 語音應用落地與智慧服務創新。 本專案為數位發展部數位產業署「114年數位產業跨域軟體基盤系統建置案」之實證成果之一，旨在推動台灣語音技術開源生態，協助資訊服務業者強化智慧應用能量，落實在地 AI 技術自主發展，由台灣大哥大執行與維護。"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
+  },
+  {
+   "id": "taiwanese-hokkien-tts",
+   "name": "taiwanese-hokkien-tts",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/terry990824-arch/taiwanese-hokkien-tts"
+   },
+   "summary": {
+    "en": "Experimental v1 Taiwanese Hokkien TTS built on GPT-SoVITS with a Taiwanese Hokkien text frontend (code MIT, released weights CC BY-SA 4.0)",
+    "zh-TW": "實驗性第一版臺灣台語 TTS：以 GPT-SoVITS 為骨幹，加上台語文字前端（程式 MIT，釋出權重 CC BY-SA 4.0）"
+   },
+   "tasks": [
+    "voice.tts"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT (code) + CC BY-SA 4.0 (weights)",
+    "class": "mixed",
+    "commercial_use": "yes",
+    "note": "Code is MIT; base model weights in the release are CC BY-SA 4.0 (see WEIGHTS-LICENSE.md)."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 0,
+    "last_push": "2026-12-26",
+    "created_at": "2026-12-24",
+    "latest_release": "v1",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": null
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/terry990824-arch/taiwanese-hokkien-tts",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/terry990824-arch/taiwanese-hokkien-tts"
+  },
+  {
+   "id": "liquidlilly-stack",
+   "name": "LiquidLilly-stack",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/mahiatlinux/LiquidLilly-stack"
+   },
+   "summary": {
+    "en": "Stack for local full-duplex speech-to-speech calls with LiquidLilly: interrupt mid-sentence or keep talking while it answers; browser client, inference and INT8 quantization (v1 experimental)",
+    "zh-TW": "本機全雙工語音通話 stack（LiquidLilly）：可中途插話、邊聽邊說；含瀏覽器用戶端、推論與 INT8 量化程式（v1 仍屬實驗性）"
+   },
+   "tasks": [
+    "voice.dialogue"
+   ],
+   "interfaces": [
+    "library",
+    "web-app"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 209,
+    "last_push": "2026-12-25",
+    "created_at": "2026-12-19",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Stack for local full-duplex speech-to-speech model LiquidLilly"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/mahiatlinux/LiquidLilly-stack",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/mahiatlinux/LiquidLilly-stack"
+  },
+  {
+   "id": "glassvoice",
+   "name": "Glassvoice",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/nicholaslocascio/glassvoice",
+    "homepage": "https://glassvoice.pages.dev"
+   },
+   "summary": {
+    "en": "TTS from a 3D anatomically accurate vocal-tract simulation driven by muscles and a 3.5M-parameter neural motor network; runs locally in the browser via WebAssembly",
+    "zh-TW": "用 3D 解剖級聲道物理模擬發聲的 TTS，由肌肉與 350 萬參數神經運動網路驅動，可在瀏覽器以 WebAssembly 本機執行"
+   },
+   "tasks": [
+    "voice.tts"
+   ],
+   "interfaces": [
+    "library",
+    "web-app"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 78,
+    "last_push": "2026-12-27",
+    "created_at": "2026-12-24",
+    "latest_release": null,
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "MIT",
+    "description": "3D anatomically accurate physical human vocal tract controlled by muscles & a 3.5M-param (3.5 MB) neural motor network, running locally in WebAssembly"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/nicholaslocascio/glassvoice",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/nicholaslocascio/glassvoice"
   }
  ]
 }
