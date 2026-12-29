@@ -1,7 +1,7 @@
 {
  "schema": "awesome-hub/tool@v3",
  "domain": "voice",
- "generated": "2026-12-07",
+ "generated": "2026-12-28",
  "tools": [
   {
    "id": "deepfilternet",
@@ -45,7 +45,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 5132,
+    "stars": 5305,
     "last_push": "2026-11-06",
     "created_at": "2021-10-10",
     "latest_release": "v0.5.6",
@@ -147,7 +147,7 @@
     }
    ],
    "github": {
-    "stars": 113734,
+    "stars": 116535,
     "last_push": "2026-08-31",
     "latest_release": "v20250625",
     "archived": false,
@@ -237,8 +237,8 @@
    ],
    "install": "pip install faster-whisper",
    "github": {
-    "stars": 27113,
-    "last_push": "2026-11-25",
+    "stars": 27889,
+    "last_push": "2026-12-21",
     "created_at": "2023-02-11",
     "latest_release": "v1.2.1",
     "archived": false,
@@ -330,8 +330,8 @@
     }
    ],
    "github": {
-    "stars": 23182,
-    "last_push": "2026-11-29",
+    "stars": 23700,
+    "last_push": "2026-12-28",
     "created_at": "2022-09-24",
     "latest_release": "v1.4.5",
     "archived": false,
@@ -399,8 +399,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 1785,
-    "last_push": "2026-11-20",
+    "stars": 1790,
+    "last_push": "2026-12-08",
     "created_at": "2025-09-22",
     "latest_release": "v2.0.2",
     "archived": false,
@@ -575,7 +575,7 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 16657,
+    "stars": 16893,
     "last_push": "2026-09-12",
     "created_at": "2024-10-31",
     "latest_release": "v1.4.2",
@@ -663,10 +663,10 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 19432,
-    "last_push": "2026-11-13",
+    "stars": 19856,
+    "last_push": "2026-12-28",
     "created_at": "2024-08-09",
-    "latest_release": "v3.2.0",
+    "latest_release": "v3.3.0",
     "archived": false,
     "language": "Python",
     "license_detected": "Apache-2.0",
@@ -756,8 +756,8 @@
     }
    ],
    "github": {
-    "stars": 26220,
-    "last_push": "2026-11-21",
+    "stars": 27230,
+    "last_push": "2026-12-24",
     "created_at": "2022-12-09",
     "latest_release": "v3.8.6",
     "archived": false,
@@ -847,8 +847,8 @@
     "zh-CN"
    ],
    "github": {
-    "stars": 7863,
-    "last_push": "2026-11-23",
+    "stars": 7902,
+    "last_push": "2026-12-21",
     "created_at": "2022-10-28",
     "latest_release": null,
     "archived": false,
@@ -891,6 +891,76 @@
    "url": "https://github.com/mli/autocut"
   },
   {
+   "id": "inworld-voice-isolator",
+   "name": "Inworld Voice Isolator",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/inworld-ai/voice-isolator"
+   },
+   "summary": {
+    "en": "Apache-2.0 48 kHz voice isolation models (64M offline and 58M real-time) for separating clean speech from background noise and mixed audio.",
+    "zh-TW": "Apache-2.0 授權的 48kHz 人聲分離模型（64M 離線版／58M 即時版），可從噪音與混音中抽出乾淨人聲"
+   },
+   "tasks": [
+    "audio.denoise"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 744,
+    "last_push": "2026-12-22",
+    "created_at": "2026-11-16",
+    "latest_release": "v1.5.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Voice isolation — separating clean speech from background noise and mixed audio."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/inworld-ai/voice-isolator",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-20 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/inworld-ai/voice-isolator"
+  },
+  {
    "id": "openaudiofix",
    "name": "openaudiofix",
    "kind": "app",
@@ -920,7 +990,7 @@
    },
    "github": {
     "stars": 0,
-    "last_push": "2026-11-28",
+    "last_push": "2026-12-25",
     "created_at": "2026-11-11",
     "latest_release": "v0.2.0",
     "archived": false,
@@ -973,6 +1043,84 @@
    "url": "https://github.com/romanticamaj/openaudiofix"
   },
   {
+   "id": "whisper-cpp",
+   "name": "whisper.cpp",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/ggml-org/whisper.cpp"
+   },
+   "summary": {
+    "en": "Port of OpenAI's Whisper model in C/C++",
+    "zh-TW": "OpenAI Whisper 的 C/C++ 移植版，不需 GPU 也能在本機跑"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 56564,
+    "last_push": "2026-12-11",
+    "created_at": "2022-09-25",
+    "latest_release": "v1.9.6",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "MIT",
+    "description": "Port of OpenAI's Whisper model in C/C++"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:speech-recognition stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:speech-recognition+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:speech-recognition stars:>=300 pushed:>=2026-07-02 · matched: speech, whisper"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/ggml-org/whisper.cpp"
+  },
+  {
    "id": "handy",
    "name": "Handy",
    "kind": "app",
@@ -1001,10 +1149,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 40732,
-    "last_push": "2026-11-27",
+    "stars": 44107,
+    "last_push": "2026-12-22",
     "created_at": "2025-02-13",
-    "latest_release": "v0.10.2",
+    "latest_release": "v0.10.3",
     "archived": false,
     "language": "Rust",
     "license_detected": "MIT",
@@ -1052,6 +1200,85 @@
    "url": "https://github.com/cjpais/Handy"
   },
   {
+   "id": "funasr",
+   "name": "FunASR",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/modelscope/FunASR",
+    "homepage": "https://www.funasr.com/"
+   },
+   "summary": {
+    "en": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
+    "zh-TW": "阿里達摩院的開源語音辨識工具包：串流 ASR、VAD、標點、說話者分離"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "mcp"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 21508,
+    "last_push": "2026-12-29",
+    "created_at": "2022-11-24",
+    "latest_release": "v1.5.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:speech-recognition stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:speech-recognition+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:speech-recognition stars:>=300 pushed:>=2026-07-02 · matched: speech, voice, asr, whisper, audio"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/modelscope/FunASR"
+  },
+  {
    "id": "fluidvoice",
    "name": "FluidVoice",
    "kind": "app",
@@ -1080,14 +1307,14 @@
     "mcp": false
    },
    "github": {
-    "stars": 13364,
-    "last_push": "2026-11-29",
+    "stars": 13856,
+    "last_push": "2026-12-28",
     "created_at": "2025-09-21",
-    "latest_release": "v1.6.13",
+    "latest_release": "v1.6.16",
     "archived": false,
     "language": "Swift",
     "license_detected": "GPL-3.0",
-    "description": "Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testflight!  Android, Linux waitlist open! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more"
+    "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more"
    },
    "lifecycle": {
     "status": "listed",
@@ -1131,6 +1358,148 @@
    "url": "https://github.com/altic-dev/FluidVoice"
   },
   {
+   "id": "hex-dictation",
+   "name": "Hex",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/anomalyco/hex",
+    "homepage": "https://anoma.ly/hex"
+   },
+   "summary": {
+    "en": "Cross-platform local voice dictation app (macOS, Windows, Linux): hold a hotkey to speak and paste, with Traditional Chinese UI support.",
+    "zh-TW": "跨平台本機語音輸入工具（按住快捷鍵說話即貼上），介面支援繁體中文"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 12202,
+    "last_push": "2026-12-28",
+    "created_at": "2026-07-17",
+    "latest_release": "v3.9.1",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "MIT",
+    "description": "Local voice dictation for mac, windows and linux"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/anomalyco/hex",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-04 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/anomalyco/hex"
+  },
+  {
+   "id": "cicada",
+   "name": "Cicada (知了)",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/wquguru/cicada",
+    "homepage": "https://cicada.indaloop.app"
+   },
+   "summary": {
+    "en": "Free open-source live bilingual subtitles, simultaneous interpretation, and AI meeting notes from system audio across macOS, Windows, Linux, and Android.",
+    "zh-TW": "知了 Cicada：直接監聽系統音訊，替任何會議或直播提供即時雙語字幕、同步口譯與 AI 會議紀要"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 4945,
+    "last_push": "2026-12-21",
+    "created_at": "2026-11-01",
+    "latest_release": "v1.11.0",
+    "archived": false,
+    "language": "Swift",
+    "license_detected": "Apache-2.0",
+    "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/wquguru/cicada",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-12 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/wquguru/cicada"
+  },
+  {
    "id": "fun-asr",
    "name": "Fun-ASR",
    "kind": "model",
@@ -1159,10 +1528,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 1616,
-    "last_push": "2026-11-20",
+    "stars": 1649,
+    "last_push": "2026-12-28",
     "created_at": "2025-12-15",
-    "latest_release": "runtime-llamacpp-v0.1.10",
+    "latest_release": "v2026.12.27",
     "archived": false,
     "language": "C",
     "license_detected": "Apache-2.0",
@@ -1237,7 +1606,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 750,
+    "stars": 764,
     "last_push": "2026-06-02",
     "created_at": "2026-02-12",
     "latest_release": null,
@@ -1286,6 +1655,223 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/FireRedTeam/FireRedASR2S"
+  },
+  {
+   "id": "taiwan-tongues-asr-ce",
+   "name": "Taiwan Tongues ASR CE",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
+   },
+   "summary": {
+    "en": "Open ASR for Taiwan's languages: Mandarin, Taiwanese Hokkien, Hakka and English, with training/fine-tuning scripts and offline + streaming API services",
+    "zh-TW": "台灣多元語言開源語音辨識：國語、台語、客語與英語，附訓練／微調流程與離線、即時 API 服務"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "library",
+    "http-api"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 128,
+    "last_push": "2026-12-18",
+    "created_at": "2025-10-01",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Taiwan Tongues ASR CE 是一個開源語音辨識（Automatic Speech Recognition, ASR）模型專案，專為台灣多元語言環境設計。 本模型支援 國語、台語、客語與英語，提供本地多語混合語音辨識，讓開發者與資訊服務業者可運用此開源模型進行 ASR 模型訓練、微調與發展在地化應用，以低成本、高效率進行 ASR 語音應用落地與智慧服務創新。 本專案為數位發展部數位產業署「114年數位產業跨域軟體基盤系統建置案」之實證成果之一，旨在推動台灣語音技術開源生態，協助資訊服務業者強化智慧應用能量，落實在地 AI 技術自主發展，由台灣大哥大執行與維護。"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
+  },
+  {
+   "id": "blackbear-asr",
+   "name": "BlackBear-ASR (黑熊)",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/OpenFormosa/blackbear-asr",
+    "homepage": "https://openformosa.com/blog/2026/11/28/blackbear-asr/"
+   },
+   "summary": {
+    "en": "Open-source streaming ASR model that recognizes both Taiwanese Mandarin and Taiwanese Hokkien (Taigi) in a single model.",
+    "zh-TW": "OpenFormosa 黑熊 ASR：單一模型同時聽得懂台灣華語與台語的開源串流語音辨識"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "library",
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 45,
+    "last_push": "2026-12-26",
+    "created_at": "2026-11-28",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "開源語音辨識：同一個模型聽得懂臺灣國語與臺語，支援即時字幕與指令。Open ASR for Taiwanese Mandarin and Taiwanese (Taigi), streaming, Apache 2.0."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/OpenFormosa/blackbear-asr",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-12 music-tech); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/OpenFormosa/blackbear-asr"
+  },
+  {
+   "id": "listenmiao",
+   "name": "ListenMiao",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/Scorpio-meow/ListenMiao",
+    "homepage": "https://scorpio-meow.github.io/ListenMiao/"
+   },
+   "summary": {
+    "en": "Local subtitle and transcription tool powered by Breeze ASR 25/26 for Taiwanese Mandarin, code-switching, and Taiwanese Hokkien, with diarization, SRT export, CLI, MCP, and Agent Skill.",
+    "zh-TW": "用 Breeze ASR 25／26 在本機把錄音與影片轉成字幕，支援台灣華語、中英夾雜與台語，附講者分離、SRT 匯出、MCP 與 Agent Skill"
+   },
+   "tasks": [
+    "captions.asr"
+   ],
+   "interfaces": [
+    "desktop-app",
+    "cli",
+    "mcp",
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": true
+   },
+   "github": {
+    "stars": 5,
+    "last_push": "2026-12-26",
+    "created_at": "2026-10-28",
+    "latest_release": "v0.7.32",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Turn meeting recordings, lectures and videos into editable subtitles and transcripts on your own PC or server. Taiwanese Mandarin, Mandarin–English code-switching and Taiwanese Hokkien, with Breeze ASR 25/26. Punctuation, speaker diarization, hotwords, multi-user sharing, SRT/DOCX export, burn-in, CLI, MCP, Agent Skill. CPU, Intel/NVIDIA/AMD GPU."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Scorpio-meow/ListenMiao",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-15 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Scorpio-meow/ListenMiao"
   },
   {
    "id": "asr-crosscheck",
@@ -1397,7 +1983,7 @@
    },
    "github": {
     "stars": 0,
-    "last_push": "2026-11-14",
+    "last_push": "2026-12-01",
     "created_at": "2026-06-30",
     "latest_release": null,
     "archived": false,
@@ -1477,8 +2063,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 572,
-    "last_push": "2026-11-04",
+    "stars": 595,
+    "last_push": "2026-12-21",
     "created_at": "2026-03-10",
     "latest_release": null,
     "archived": false,
@@ -1560,10 +2146,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 15407,
-    "last_push": "2026-11-29",
+    "stars": 16085,
+    "last_push": "2026-12-28",
     "created_at": "2023-10-19",
-    "latest_release": "livekit-agents@1.9.0",
+    "latest_release": "livekit-agents@1.9.7",
     "archived": false,
     "language": "Python",
     "license_detected": "Apache-2.0",
@@ -1638,8 +2224,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 11250,
-    "last_push": "2026-11-29",
+    "stars": 11291,
+    "last_push": "2026-12-25",
     "created_at": "2024-06-19",
     "latest_release": "0.11.77",
     "archived": false,
@@ -1688,6 +2274,84 @@
    "url": "https://github.com/TEN-framework/ten-framework"
   },
   {
+   "id": "luna-translator",
+   "name": "Luna-Translator",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/VUILabsAI/Luna-Translator",
+    "homepage": "https://simultrans.vuilabs.ai/welcome/en/?utm_source=github"
+   },
+   "summary": {
+    "en": "LunaLingo: Live Translation (小月翻译, formerly Luna Translator / Luna 同传) — Real-time speech-to-speech simultaneous interpreting across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
+    "zh-TW": "即時語音對語音同步口譯（小月翻譯）"
+   },
+   "tasks": [
+    "voice.agent"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 8669,
+    "last_push": "2026-12-28",
+    "created_at": "2026-10-28",
+    "latest_release": "v0.3.4",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "Apache-2.0",
+    "description": "LunaLingo: Live Translation (小月翻译, formerly Luna Translator / Luna 同传) — Real-time speech-to-speech simultaneous interpreting across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live)."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:voice-cloning stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:voice-cloning+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:voice-cloning stars:>=300 pushed:>=2026-07-02 · matched: speech, voice, audio"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/VUILabsAI/Luna-Translator"
+  },
+  {
    "id": "qwen-audio-agent",
    "name": "qwen-audio-agent",
    "kind": "framework",
@@ -1716,10 +2380,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 3298,
-    "last_push": "2026-11-23",
+    "stars": 3451,
+    "last_push": "2026-12-28",
     "created_at": "2026-07-27",
-    "latest_release": "v2.1.0",
+    "latest_release": "v2.3.0",
     "archived": false,
     "language": "JavaScript",
     "license_detected": "Apache-2.0",
@@ -1793,7 +2457,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 2116,
+    "stars": 2119,
     "last_push": "2026-08-03",
     "created_at": "2026-04-05",
     "latest_release": "v2.0.0",
@@ -1843,6 +2507,147 @@
    "url": "https://github.com/fikrikarim/parlor"
   },
   {
+   "id": "haru",
+   "name": "Haru",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/higurashi-ai/Haru",
+    "homepage": "https://huggingface.co/higurashi-ai/Haru-4B"
+   },
+   "summary": {
+    "en": "Low-latency, multilingual, full-duplex spoken dialogue foundation model (Haru-4B, 133 ms frames).",
+    "zh-TW": "Haru-4B：低延遲、多語言的全雙工語音對話基礎模型（133ms 一幀）"
+   },
+   "tasks": [
+    "voice.agent"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1505,
+    "last_push": "2026-12-08",
+    "created_at": "2026-11-12",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Haru: a low-latency, multilingual, full-duplex spoken dialogue model"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/higurashi-ai/Haru",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-14 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/higurashi-ai/Haru"
+  },
+  {
+   "id": "amphionlive",
+   "name": "AmphionLive",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/AmphionTeam/AmphionLive",
+    "homepage": "https://amphionlive.github.io"
+   },
+   "summary": {
+    "en": "Open-source full-duplex voice interaction agent (models, data, and harness) that calls tools while speaking and integrates with Claude Code, Codex CLI, and Pi.",
+    "zh-TW": "開源全雙工語音互動 agent（含模型與 harness），可邊講話邊呼叫工具，直接接 Claude Code／Codex CLI／Pi"
+   },
+   "tasks": [
+    "voice.agent"
+   ],
+   "interfaces": [
+    "library",
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 531,
+    "last_push": "2026-12-27",
+    "created_at": "2026-11-12",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness. Research preview for full-duplex voice features in SkyDive."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/AmphionTeam/AmphionLive",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-10 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/AmphionTeam/AmphionLive"
+  },
+  {
    "id": "gpt-sovits",
    "name": "GPT-SoVITS",
    "kind": "model",
@@ -1886,7 +2691,7 @@
     "en"
    ],
    "github": {
-    "stars": 64316,
+    "stars": 65543,
     "last_push": "2026-11-11",
     "created_at": "2024-01-14",
     "latest_release": "20250606v2pro",
@@ -1967,7 +2772,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 38360,
+    "stars": 38507,
     "last_push": "2025-04-19",
     "created_at": "2023-11-29",
     "latest_release": null,
@@ -1996,7 +2801,7 @@
      }
     ],
     "flags": [
-     "no push for 590 days"
+     "no push for 618 days"
     ]
    },
    "curation": {
@@ -2044,8 +2849,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 17519,
-    "last_push": "2026-11-23",
+    "stars": 18865,
+    "last_push": "2026-12-21",
     "created_at": "2026-03-31",
     "latest_release": "0.2.1",
     "archived": false,
@@ -2094,6 +2899,297 @@
    "url": "https://github.com/k2-fsa/OmniVoice"
   },
   {
+   "id": "audio-cpp",
+   "name": "audio.cpp",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/0xShug0/audio.cpp"
+   },
+   "summary": {
+    "en": "All-in-one pure C++ inference engine for audio models powered by ggml, supporting TTS, voice cloning, ASR, and multi-model recipes.",
+    "zh-TW": "純 C++／ggml 打造的多合一音訊模型推論引擎，支援多種 TTS、聲音複製、ASR 與多模型組合"
+   },
+   "tasks": [
+    "voice.clone",
+    "voice.tts"
+   ],
+   "interfaces": [
+    "cli",
+    "http-api",
+    "web-app"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes",
+    "note": "Engine is Apache-2.0; individual model weights keep their original licenses (see docs/model_licenses.md)."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 5178,
+    "last_push": "2026-12-28",
+    "created_at": "2026-06-23",
+    "latest_release": "v0.9.9",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "NOASSERTION",
+    "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-10-30 ai-infra, 2026-11-06 ai-infra, 2026-11-16 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/0xShug0/audio.cpp"
+  },
+  {
+   "id": "hachimic",
+   "name": "HachiMic",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/Hajimi0721owo/HachiMic"
+   },
+   "summary": {
+    "en": "Local voice studio for AI agents: voice cloning, line-by-line dubbing and real-time voice chat (Mac MLX / Windows CUDA), with a web UI and agent CLI",
+    "zh-TW": "給 AI agent 用的本地聲音工作室：音色複製、逐句配音與即時語音對話（Mac MLX／Windows CUDA），附網頁介面與 agent 指令列"
+   },
+   "tasks": [
+    "voice.clone"
+   ],
+   "interfaces": [
+    "web-app",
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 379,
+    "last_push": "2026-12-27",
+    "created_at": "2026-12-20",
+    "latest_release": "v0.4.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Hajimi0721owo/HachiMic",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/Hajimi0721owo/HachiMic"
+  },
+  {
+   "id": "reverb-tts",
+   "name": "Reverb-TTS",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/software-mansion-labs/Reverb-TTS"
+   },
+   "summary": {
+    "en": "Lightweight 297M TTS with zero-shot voice cloning from 3-10 s of speech, 7 languages, built for edge devices (code Apache-2.0, weights CC BY-NC 4.0)",
+    "zh-TW": "輕量 297M TTS，用 3–10 秒語音即可 zero-shot 複製聲音，支援 7 種語言，為邊緣裝置最佳化（程式 Apache-2.0，權重 CC BY-NC 4.0）"
+   },
+   "tasks": [
+    "voice.clone",
+    "voice.tts"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0 (code) + CC BY-NC 4.0 (weights)",
+    "class": "mixed",
+    "commercial_use": "conditional",
+    "note": "Code is Apache-2.0; model weights are CC BY-NC 4.0 (non-commercial)."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 138,
+    "last_push": "2026-11-24",
+    "created_at": "2026-11-06",
+    "latest_release": "v1.0.1",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "A research project focused on developing a lightweight neural voice cloning and speech synthesis system, optimized for deployment on edge devices."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/software-mansion-labs/Reverb-TTS",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/software-mansion-labs/Reverb-TTS"
+  },
+  {
+   "id": "voice-studio-nasa8x",
+   "name": "Voice Studio",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/nasa8x/voice-studio"
+   },
+   "summary": {
+    "en": "Local-first open-source ElevenLabs alternative: voice cloning, personas from text, dubbing, audiobooks, long-form transcription, OpenAI-compatible REST API and native MCP server",
+    "zh-TW": "本地優先的開源 ElevenLabs 替代品：聲音複製、文字設計角色聲線、影片配音、有聲書、長音檔轉錄，附 OpenAI 相容 REST API 與原生 MCP server"
+   },
+   "tasks": [
+    "voice.clone"
+   ],
+   "interfaces": [
+    "desktop-app",
+    "http-api",
+    "mcp"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 115,
+    "last_push": "2026-12-26",
+    "created_at": "2026-12-14",
+    "latest_release": "v1.1.3",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "Apache-2.0",
+    "description": "The Open-Source, Local-First Alternative to ElevenLabs. Clone voices, design personas from text, dub videos, produce chaptered audiobooks, transcribe 2+ hour media, and run any Hugging Face voice model privately on your own hardware — with an OpenAI-compatible REST API and native MCP server built in."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/nasa8x/voice-studio",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/nasa8x/voice-studio"
+  },
+  {
    "id": "rvc-webui",
    "name": "RVC WebUI",
    "kind": "app",
@@ -2131,8 +3227,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 39379,
-    "last_push": "2026-08-04",
+    "stars": 39826,
+    "last_push": "2026-12-28",
     "created_at": "2023-03-27",
     "latest_release": "2.3.260718",
     "archived": false,
@@ -2199,8 +3295,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 4094,
-    "last_push": "2026-11-29",
+    "stars": 4251,
+    "last_push": "2026-12-27",
     "created_at": "2023-08-07",
     "latest_release": "3.7.2",
     "archived": false,
@@ -2288,7 +3384,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 57624,
+    "stars": 57956,
     "last_push": "2026-10-08",
     "created_at": "2025-08-25",
     "latest_release": null,
@@ -2367,7 +3463,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 19433,
+    "stars": 19446,
     "last_push": "2025-11-19",
     "created_at": "2025-04-19",
     "latest_release": null,
@@ -2396,7 +3492,7 @@
      }
     ],
     "flags": [
-     "no push for 376 days"
+     "no push for 404 days"
     ]
    },
    "curation": {
@@ -2415,6 +3511,76 @@
    "health": "stale",
    "agent_score": 1,
    "url": "https://github.com/nari-labs/dia"
+  },
+  {
+   "id": "liquidlilly-stack",
+   "name": "LiquidLilly-stack",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/mahiatlinux/LiquidLilly-stack"
+   },
+   "summary": {
+    "en": "Stack for local full-duplex speech-to-speech calls with LiquidLilly: interrupt mid-sentence or keep talking while it answers; browser client, inference and INT8 quantization (v1 experimental)",
+    "zh-TW": "本機全雙工語音通話 stack（LiquidLilly）：可中途插話、邊聽邊說；含瀏覽器用戶端、推論與 INT8 量化程式（v1 仍屬實驗性）"
+   },
+   "tasks": [
+    "voice.dialogue"
+   ],
+   "interfaces": [
+    "library",
+    "web-app"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 209,
+    "last_push": "2026-12-25",
+    "created_at": "2026-12-19",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Stack for local full-duplex speech-to-speech model LiquidLilly"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/mahiatlinux/LiquidLilly-stack",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/mahiatlinux/LiquidLilly-stack"
   },
   {
    "id": "voicestudio",
@@ -2445,10 +3611,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 120220,
-    "last_push": "2026-11-29",
+    "stars": 136740,
+    "last_push": "2026-12-28",
     "created_at": "2026-04-09",
-    "latest_release": "v0.5.8",
+    "latest_release": "v0.6.3",
     "archived": false,
     "language": "Python",
     "license_detected": "AGPL-3.0",
@@ -2523,7 +3689,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 43088,
+    "stars": 44936,
     "last_push": "2026-11-09",
     "created_at": "2025-09-16",
     "latest_release": "2.0.3",
@@ -2613,7 +3779,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 40048,
+    "stars": 40229,
     "last_push": "2026-04-10",
     "created_at": "2024-05-27",
     "latest_release": "v0.2.5",
@@ -2728,7 +3894,7 @@
      }
     ],
     "flags": [
-     "no push for 833 days"
+     "no push for 861 days"
     ]
    },
    "curation": {
@@ -2796,8 +3962,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 33922,
-    "last_push": "2026-11-14",
+    "stars": 34392,
+    "last_push": "2026-12-07",
     "created_at": "2023-10-10",
     "latest_release": "v1.5.1",
     "archived": false,
@@ -2877,8 +4043,8 @@
    },
    "install": "pip install chatterbox-tts",
    "github": {
-    "stars": 28200,
-    "last_push": "2026-11-04",
+    "stars": 29332,
+    "last_push": "2026-12-26",
     "created_at": "2025-04-23",
     "latest_release": "v0.1.2",
     "archived": false,
@@ -2960,7 +4126,7 @@
     "en"
    ],
    "github": {
-    "stars": 25346,
+    "stars": 25697,
     "last_push": "2026-09-29",
     "created_at": "2025-02-06",
     "latest_release": "v2.5.0",
@@ -3040,8 +4206,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 24566,
-    "last_push": "2026-05-25",
+    "stars": 25024,
+    "last_push": "2026-12-11",
     "created_at": "2024-07-03",
     "latest_release": null,
     "archived": false,
@@ -3081,6 +4247,161 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/QwenAudio/CosyVoice"
+  },
+  {
+   "id": "ebook2audiobook",
+   "name": "ebook2audiobook",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/DrewThomasson/ebook2audiobook"
+   },
+   "summary": {
+    "en": "Generate audiobooks from e-books, 50+ TTS engines with voice cloning and 1696 languages!",
+    "zh-TW": "把電子書轉成有聲書，支援多種 TTS 引擎與聲音複製"
+   },
+   "tasks": [
+    "voice.tts"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 20961,
+    "last_push": "2026-12-28",
+    "created_at": "2024-01-22",
+    "latest_release": "v26.12.28",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Generate audiobooks from e-books, 50+ TTS engines with voice cloning and 1696 languages!"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:tts stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:tts+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:tts stars:>=300 pushed:>=2026-07-02 · matched: tts, voice"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/DrewThomasson/ebook2audiobook"
+  },
+  {
+   "id": "sherpa-onnx",
+   "name": "sherpa-onnx",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/k2-fsa/sherpa-onnx",
+    "homepage": "https://k2-fsa.github.io/sherpa/onnx/index.html"
+   },
+   "summary": {
+    "en": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android",
+    "zh-TW": "用 ONNX 在本機與行動裝置跑語音辨識、TTS、說話者分離、降噪與 VAD"
+   },
+   "tasks": [
+    "voice.tts"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 16979,
+    "last_push": "2026-12-29",
+    "created_at": "2022-09-01",
+    "latest_release": "asr-models-rknn",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "Apache-2.0",
+    "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-29",
+    "history": [
+     {
+      "date": "2026-12-29",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:text-to-speech stars:>=300 pushed:>=2026-07-02"
+     },
+     {
+      "date": "2026-12-29",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "chat 2026-12-29"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:text-to-speech+stars:>=300+pushed:>=2026-07-02&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-12-29",
+      "evidence": "GitHub search: topic:text-to-speech stars:>=300 pushed:>=2026-07-02 · matched: speech, text-to-speech, asr"
+     }
+    ],
+    "verified_on": "2026-12-29"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/k2-fsa/sherpa-onnx"
   },
   {
    "id": "f5-tts",
@@ -3124,10 +4445,10 @@
    },
    "install": "pip install f5-tts",
    "github": {
-    "stars": 15682,
-    "last_push": "2026-11-26",
+    "stars": 15835,
+    "last_push": "2026-12-26",
     "created_at": "2024-10-08",
-    "latest_release": "1.2.0",
+    "latest_release": "1.2.1",
     "archived": false,
     "language": "Python",
     "license_detected": "MIT",
@@ -3202,7 +4523,7 @@
    },
    "install": "pip install kokoro",
    "github": {
-    "stars": 10464,
+    "stars": 11125,
     "last_push": "2025-08-06",
     "created_at": "2025-01-10",
     "latest_release": null,
@@ -3231,7 +4552,7 @@
      }
     ],
     "flags": [
-     "no push for 481 days"
+     "no push for 509 days"
     ]
    },
    "curation": {
@@ -3279,8 +4600,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 8394,
-    "last_push": "2026-06-05",
+    "stars": 8425,
+    "last_push": "2026-12-11",
     "created_at": "2025-07-20",
     "latest_release": null,
     "archived": false,
@@ -3368,10 +4689,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 6456,
-    "last_push": "2026-11-28",
+    "stars": 6782,
+    "last_push": "2026-12-26",
     "created_at": "2025-03-28",
-    "latest_release": "v1.8.0",
+    "latest_release": "v1.9.2",
     "archived": false,
     "language": "C++",
     "license_detected": "GPL-3.0",
@@ -3438,12 +4759,12 @@
     "mcp": false
    },
    "github": {
-    "stars": 6348,
-    "last_push": "2026-07-30",
+    "stars": 6714,
+    "last_push": "2026-12-25",
     "created_at": "2025-10-02",
-    "latest_release": null,
+    "latest_release": "v2.0.0",
     "archived": false,
-    "language": "Python",
+    "language": "C++",
     "license_detected": "NOASSERTION",
     "description": "On-device TTS model by Neuphonic"
    },
@@ -3515,8 +4836,8 @@
     "mcp": false
    },
    "github": {
-    "stars": 4060,
-    "last_push": "2026-11-18",
+    "stars": 4070,
+    "last_push": "2026-12-22",
     "created_at": "2023-08-26",
     "latest_release": "v0.8.10",
     "archived": false,
@@ -3593,10 +4914,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 3656,
-    "last_push": "2026-11-29",
+    "stars": 4063,
+    "last_push": "2026-12-27",
     "created_at": "2025-10-28",
-    "latest_release": "app-v0.19.0",
+    "latest_release": "app-v0.19.8",
     "archived": false,
     "language": "Python",
     "license_detected": "Apache-2.0",
@@ -3671,10 +4992,10 @@
     "mcp": false
    },
    "github": {
-    "stars": 2396,
-    "last_push": "2026-11-27",
+    "stars": 2661,
+    "last_push": "2026-12-28",
     "created_at": "2026-09-15",
-    "latest_release": "v0.9.0",
+    "latest_release": "v1.1.0",
     "archived": false,
     "language": "TypeScript",
     "license_detected": "Apache-2.0",
@@ -3762,10 +5083,10 @@
    },
    "install": "pip install coqui-tts",
    "github": {
-    "stars": 2356,
-    "last_push": "2026-11-28",
+    "stars": 2364,
+    "last_push": "2026-12-23",
     "created_at": "2023-10-31",
-    "latest_release": "v0.28.0",
+    "latest_release": "v0.29.0",
     "archived": false,
     "language": "Python",
     "license_detected": "MPL-2.0",
@@ -3832,7 +5153,7 @@
     "mcp": false
    },
    "github": {
-    "stars": 1839,
+    "stars": 2129,
     "last_push": "2026-11-17",
     "created_at": "2026-08-25",
     "latest_release": null,
@@ -3880,6 +5201,155 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/breezeblue-ai/breeze-tts"
+  },
+  {
+   "id": "breeze-tts-2-cpp",
+   "name": "Breeze-TTS-2.cpp",
+   "kind": "cli",
+   "source": {
+    "repo": "https://github.com/HoppouAI/Breeze-TTS-2.cpp",
+    "homepage": "https://huggingface.co/HoppouAI/Breeze-TTS-2.cpp"
+   },
+   "summary": {
+    "en": "Pure C++ GGUF runtime for Breeze TTS 2 (bilingual English and Mandarin) with voice design and cloning; runs on NVIDIA/AMD/Intel via Vulkan without Python.",
+    "zh-TW": "免 Python 的 Breeze TTS 2 純 C++ GGUF 推論引擎（英中雙語、支援聲音設計與複製），透過 Vulkan 跑各家顯卡"
+   },
+   "tasks": [
+    "voice.tts",
+    "voice.clone"
+   ],
+   "interfaces": [
+    "cli",
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "built-on",
+     "target": "breeze-tts"
+    }
+   ],
+   "github": {
+    "stars": 243,
+    "last_push": "2026-11-16",
+    "created_at": "2026-08-26",
+    "latest_release": "v0.1.7",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "Apache-2.0",
+    "description": "Bilingual English and Mandarin text to speech in C++ and GGUF. Voice design, cloning, direction and experimental voice conversion. Vulkan backend, streaming HTTP and WebSocket server, web UI and a C API."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/HoppouAI/Breeze-TTS-2.cpp",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-06 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/HoppouAI/Breeze-TTS-2.cpp"
+  },
+  {
+   "id": "glassvoice",
+   "name": "Glassvoice",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/nicholaslocascio/glassvoice",
+    "homepage": "https://glassvoice.pages.dev"
+   },
+   "summary": {
+    "en": "TTS from a 3D anatomically accurate vocal-tract simulation driven by muscles and a 3.5M-parameter neural motor network; runs locally in the browser via WebAssembly",
+    "zh-TW": "用 3D 解剖級聲道物理模擬發聲的 TTS，由肌肉與 350 萬參數神經運動網路驅動，可在瀏覽器以 WebAssembly 本機執行"
+   },
+   "tasks": [
+    "voice.tts"
+   ],
+   "interfaces": [
+    "library",
+    "web-app"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 83,
+    "last_push": "2026-12-28",
+    "created_at": "2026-12-24",
+    "latest_release": null,
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "MIT",
+    "description": "3D anatomically accurate physical human vocal tract controlled by muscles & a 3.5M-param (3.5 MB) neural motor network, running locally in WebAssembly"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-28",
+    "history": [
+     {
+      "date": "2026-12-28",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/nicholaslocascio/glassvoice",
+      "author": "@romanticamaj",
+      "date": "2026-12-28",
+      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
+     }
+    ],
+    "verified_on": "2026-12-28"
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/nicholaslocascio/glassvoice"
   },
   {
    "id": "breeze-tts-zhtw",
@@ -3998,7 +5468,7 @@
    },
    "github": {
     "stars": 4,
-    "last_push": "2026-12-14",
+    "last_push": "2026-12-25",
     "created_at": "2026-12-07",
     "latest_release": null,
     "archived": false,
@@ -4039,945 +5509,6 @@
    "url": "https://github.com/OpenFormosa/BlueMagpie-TTS-v2"
   },
   {
-   "id": "blackbear-asr",
-   "name": "BlackBear-ASR (黑熊)",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/OpenFormosa/blackbear-asr",
-    "homepage": "https://openformosa.com/blog/2026/11/28/blackbear-asr/"
-   },
-   "summary": {
-    "en": "Open-source streaming ASR model that recognizes both Taiwanese Mandarin and Taiwanese Hokkien (Taigi) in a single model.",
-    "zh-TW": "OpenFormosa 黑熊 ASR：單一模型同時聽得懂台灣華語與台語的開源串流語音辨識"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "library",
-    "cli"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 39,
-    "last_push": "2026-12-16",
-    "created_at": "2026-11-28",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "開源語音辨識：同一個模型聽得懂臺灣國語與臺語，支援即時字幕與指令。Open ASR for Taiwanese Mandarin and Taiwanese (Taigi), streaming, Apache 2.0."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/OpenFormosa/blackbear-asr",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-12-12 music-tech); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/OpenFormosa/blackbear-asr"
-  },
-  {
-   "id": "listenmiao",
-   "name": "ListenMiao",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/Scorpio-meow/ListenMiao",
-    "homepage": "https://scorpio-meow.github.io/ListenMiao/"
-   },
-   "summary": {
-    "en": "Local subtitle and transcription tool powered by Breeze ASR 25/26 for Taiwanese Mandarin, code-switching, and Taiwanese Hokkien, with diarization, SRT export, CLI, MCP, and Agent Skill.",
-    "zh-TW": "用 Breeze ASR 25／26 在本機把錄音與影片轉成字幕，支援台灣華語、中英夾雜與台語，附講者分離、SRT 匯出、MCP 與 Agent Skill"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "desktop-app",
-    "cli",
-    "mcp",
-    "agent-skill"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": true,
-    "mcp": true
-   },
-   "github": {
-    "stars": 5,
-    "last_push": "2026-12-16",
-    "created_at": "2026-10-28",
-    "latest_release": "v0.7.26",
-    "archived": false,
-    "language": "Python",
-    "license_detected": "MIT",
-    "description": "Turn meeting recordings, lectures and videos into editable subtitles and transcripts on your own PC. Taiwanese Mandarin, Mandarin–English code-switching and Taiwanese Hokkien; punctuation, speaker diarization, voice library, hotwords, SRT/DOCX export, burn-in, CLI, MCP, Agent Skill. CPU, Intel GPU, NVIDIA/AMD GPU. Speech model: Breeze ASR 25/26."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/Scorpio-meow/ListenMiao",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-12-15 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/Scorpio-meow/ListenMiao"
-  },
-  {
-   "id": "audio-cpp",
-   "name": "audio.cpp",
-   "kind": "framework",
-   "source": {
-    "repo": "https://github.com/0xShug0/audio.cpp"
-   },
-   "summary": {
-    "en": "All-in-one pure C++ inference engine for audio models powered by ggml, supporting TTS, voice cloning, ASR, and multi-model recipes.",
-    "zh-TW": "純 C++／ggml 打造的多合一音訊模型推論引擎，支援多種 TTS、聲音複製、ASR 與多模型組合"
-   },
-   "tasks": [
-    "voice.clone",
-    "voice.tts"
-   ],
-   "interfaces": [
-    "cli",
-    "http-api",
-    "web-app"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes",
-    "note": "Engine is Apache-2.0; individual model weights keep their original licenses (see docs/model_licenses.md)."
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 4875,
-    "last_push": "2026-12-17",
-    "created_at": "2026-06-23",
-    "latest_release": "v0.9.8-mr3-acemusic",
-    "archived": false,
-    "language": "C++",
-    "license_detected": "NOASSERTION",
-    "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/0xShug0/audio.cpp",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-10-30 ai-infra, 2026-11-06 ai-infra, 2026-11-16 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/0xShug0/audio.cpp"
-  },
-  {
-   "id": "breeze-tts-2-cpp",
-   "name": "Breeze-TTS-2.cpp",
-   "kind": "cli",
-   "source": {
-    "repo": "https://github.com/HoppouAI/Breeze-TTS-2.cpp",
-    "homepage": "https://huggingface.co/HoppouAI/Breeze-TTS-2.cpp"
-   },
-   "summary": {
-    "en": "Pure C++ GGUF runtime for Breeze TTS 2 (bilingual English and Mandarin) with voice design and cloning; runs on NVIDIA/AMD/Intel via Vulkan without Python.",
-    "zh-TW": "免 Python 的 Breeze TTS 2 純 C++ GGUF 推論引擎（英中雙語、支援聲音設計與複製），透過 Vulkan 跑各家顯卡"
-   },
-   "tasks": [
-    "voice.tts",
-    "voice.clone"
-   ],
-   "interfaces": [
-    "cli",
-    "library"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "relations": [
-    {
-     "type": "built-on",
-     "target": "breeze-tts"
-    }
-   ],
-   "github": {
-    "stars": 227,
-    "last_push": "2026-11-16",
-    "created_at": "2026-08-26",
-    "latest_release": "v0.1.7",
-    "archived": false,
-    "language": "C++",
-    "license_detected": "Apache-2.0",
-    "description": "Bilingual English and Mandarin text to speech in C++ and GGUF. Voice design, cloning, direction and experimental voice conversion. Vulkan backend, streaming HTTP and WebSocket server, web UI and a C API."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/HoppouAI/Breeze-TTS-2.cpp",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-06 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/HoppouAI/Breeze-TTS-2.cpp"
-  },
-  {
-   "id": "hex-dictation",
-   "name": "Hex",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/anomalyco/hex",
-    "homepage": "https://anoma.ly/hex"
-   },
-   "summary": {
-    "en": "Cross-platform local voice dictation app (macOS, Windows, Linux): hold a hotkey to speak and paste, with Traditional Chinese UI support.",
-    "zh-TW": "跨平台本機語音輸入工具（按住快捷鍵說話即貼上），介面支援繁體中文"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "desktop-app"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 10973,
-    "last_push": "2026-12-17",
-    "created_at": "2026-07-17",
-    "latest_release": "v3.9.0",
-    "archived": false,
-    "language": "Rust",
-    "license_detected": "MIT",
-    "description": "Local voice dictation for mac, windows and linux"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/anomalyco/hex",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-04 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 0,
-   "url": "https://github.com/anomalyco/hex"
-  },
-  {
-   "id": "cicada",
-   "name": "Cicada (知了)",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/wquguru/cicada",
-    "homepage": "https://cicada.indaloop.app"
-   },
-   "summary": {
-    "en": "Free open-source live bilingual subtitles, simultaneous interpretation, and AI meeting notes from system audio across macOS, Windows, Linux, and Android.",
-    "zh-TW": "知了 Cicada：直接監聽系統音訊，替任何會議或直播提供即時雙語字幕、同步口譯與 AI 會議紀要"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "desktop-app"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 4719,
-    "last_push": "2026-12-12",
-    "created_at": "2026-11-01",
-    "latest_release": "v1.11.0",
-    "archived": false,
-    "language": "Swift",
-    "license_detected": "Apache-2.0",
-    "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/wquguru/cicada",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-12 tool-scout); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 0,
-   "url": "https://github.com/wquguru/cicada"
-  },
-  {
-   "id": "inworld-voice-isolator",
-   "name": "Inworld Voice Isolator",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/inworld-ai/voice-isolator"
-   },
-   "summary": {
-    "en": "Apache-2.0 48 kHz voice isolation models (64M offline and 58M real-time) for separating clean speech from background noise and mixed audio.",
-    "zh-TW": "Apache-2.0 授權的 48kHz 人聲分離模型（64M 離線版／58M 即時版），可從噪音與混音中抽出乾淨人聲"
-   },
-   "tasks": [
-    "audio.denoise"
-   ],
-   "interfaces": [
-    "library"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 713,
-    "last_push": "2026-12-16",
-    "created_at": "2026-11-16",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "Voice isolation — separating clean speech from background noise and mixed audio."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/inworld-ai/voice-isolator",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-20 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 1,
-   "url": "https://github.com/inworld-ai/voice-isolator"
-  },
-  {
-   "id": "amphionlive",
-   "name": "AmphionLive",
-   "kind": "framework",
-   "source": {
-    "repo": "https://github.com/AmphionTeam/AmphionLive",
-    "homepage": "https://amphionlive.github.io"
-   },
-   "summary": {
-    "en": "Open-source full-duplex voice interaction agent (models, data, and harness) that calls tools while speaking and integrates with Claude Code, Codex CLI, and Pi.",
-    "zh-TW": "開源全雙工語音互動 agent（含模型與 harness），可邊講話邊呼叫工具，直接接 Claude Code／Codex CLI／Pi"
-   },
-   "tasks": [
-    "voice.agent"
-   ],
-   "interfaces": [
-    "library",
-    "cli"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 360,
-    "last_push": "2026-12-17",
-    "created_at": "2026-11-12",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness. Research preview for full-duplex voice features in SkyDive."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/AmphionTeam/AmphionLive",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-12-10 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/AmphionTeam/AmphionLive"
-  },
-  {
-   "id": "haru",
-   "name": "Haru",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/higurashi-ai/Haru",
-    "homepage": "https://huggingface.co/higurashi-ai/Haru-4B"
-   },
-   "summary": {
-    "en": "Low-latency, multilingual, full-duplex spoken dialogue foundation model (Haru-4B, 133 ms frames).",
-    "zh-TW": "Haru-4B：低延遲、多語言的全雙工語音對話基礎模型（133ms 一幀）"
-   },
-   "tasks": [
-    "voice.agent"
-   ],
-   "interfaces": [
-    "library"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 1455,
-    "last_push": "2026-12-08",
-    "created_at": "2026-11-12",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "Haru: a low-latency, multilingual, full-duplex spoken dialogue model"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-18",
-    "history": [
-     {
-      "date": "2026-12-18",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/higurashi-ai/Haru",
-      "author": "@romanticamaj",
-      "date": "2026-12-18",
-      "evidence": "Sub radar (2026-11-14 ai-infra); Gary approved batch add (t24u)."
-     }
-    ],
-    "verified_on": "2026-12-18"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice"
-   ],
-   "health": "active",
-   "agent_score": 1,
-   "url": "https://github.com/higurashi-ai/Haru"
-  },
-  {
-   "id": "reverb-tts",
-   "name": "Reverb-TTS",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/software-mansion-labs/Reverb-TTS"
-   },
-   "summary": {
-    "en": "Lightweight 297M TTS with zero-shot voice cloning from 3-10 s of speech, 7 languages, built for edge devices (code Apache-2.0, weights CC BY-NC 4.0)",
-    "zh-TW": "輕量 297M TTS，用 3–10 秒語音即可 zero-shot 複製聲音，支援 7 種語言，為邊緣裝置最佳化（程式 Apache-2.0，權重 CC BY-NC 4.0）"
-   },
-   "tasks": [
-    "voice.clone",
-    "voice.tts"
-   ],
-   "interfaces": [
-    "library"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0 (code) + CC BY-NC 4.0 (weights)",
-    "class": "mixed",
-    "commercial_use": "conditional",
-    "note": "Code is Apache-2.0; model weights are CC BY-NC 4.0 (non-commercial)."
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 137,
-    "last_push": "2026-11-24",
-    "created_at": "2026-11-06",
-    "latest_release": "v1.0.1",
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "A research project focused on developing a lightweight neural voice cloning and speech synthesis system, optimized for deployment on edge devices."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/software-mansion-labs/Reverb-TTS",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice"
-   ],
-   "health": "active",
-   "agent_score": 1,
-   "url": "https://github.com/software-mansion-labs/Reverb-TTS"
-  },
-  {
-   "id": "hachimic",
-   "name": "HachiMic",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/Hajimi0721owo/HachiMic"
-   },
-   "summary": {
-    "en": "Local voice studio for AI agents: voice cloning, line-by-line dubbing and real-time voice chat (Mac MLX / Windows CUDA), with a web UI and agent CLI",
-    "zh-TW": "給 AI agent 用的本地聲音工作室：音色複製、逐句配音與即時語音對話（Mac MLX／Windows CUDA），附網頁介面與 agent 指令列"
-   },
-   "tasks": [
-    "voice.clone"
-   ],
-   "interfaces": [
-    "web-app",
-    "cli"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false,
-    "agent_docs": [
-     "AGENTS.md"
-    ]
-   },
-   "github": {
-    "stars": 366,
-    "last_push": "2026-12-27",
-    "created_at": "2026-12-20",
-    "latest_release": "v0.4.0",
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/Hajimi0721owo/HachiMic",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/Hajimi0721owo/HachiMic"
-  },
-  {
-   "id": "voice-studio-nasa8x",
-   "name": "Voice Studio",
-   "kind": "app",
-   "source": {
-    "repo": "https://github.com/nasa8x/voice-studio"
-   },
-   "summary": {
-    "en": "Local-first open-source ElevenLabs alternative: voice cloning, personas from text, dubbing, audiobooks, long-form transcription, OpenAI-compatible REST API and native MCP server",
-    "zh-TW": "本地優先的開源 ElevenLabs 替代品：聲音複製、文字設計角色聲線、影片配音、有聲書、長音檔轉錄，附 OpenAI 相容 REST API 與原生 MCP server"
-   },
-   "tasks": [
-    "voice.clone"
-   ],
-   "interfaces": [
-    "desktop-app",
-    "http-api",
-    "mcp"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": true,
-    "agent_docs": [
-     "AGENTS.md"
-    ]
-   },
-   "github": {
-    "stars": 115,
-    "last_push": "2026-12-26",
-    "created_at": "2026-12-14",
-    "latest_release": "v1.1.3",
-    "archived": false,
-    "language": "Rust",
-    "license_detected": "Apache-2.0",
-    "description": "The Open-Source, Local-First Alternative to ElevenLabs. Clone voices, design personas from text, dub videos, produce chaptered audiobooks, transcribe 2+ hour media, and run any Hugging Face voice model privately on your own hardware — with an OpenAI-compatible REST API and native MCP server built in."
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/nasa8x/voice-studio",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice"
-   ],
-   "health": "active",
-   "agent_score": 3,
-   "url": "https://github.com/nasa8x/voice-studio"
-  },
-  {
-   "id": "taiwan-tongues-asr-ce",
-   "name": "Taiwan Tongues ASR CE",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
-   },
-   "summary": {
-    "en": "Open ASR for Taiwan's languages: Mandarin, Taiwanese Hokkien, Hakka and English, with training/fine-tuning scripts and offline + streaming API services",
-    "zh-TW": "台灣多元語言開源語音辨識：國語、台語、客語與英語，附訓練／微調流程與離線、即時 API 服務"
-   },
-   "tasks": [
-    "captions.asr"
-   ],
-   "interfaces": [
-    "library",
-    "http-api"
-   ],
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache-2.0",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 128,
-    "last_push": "2026-12-18",
-    "created_at": "2025-10-01",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "Apache-2.0",
-    "description": "Taiwan Tongues ASR CE 是一個開源語音辨識（Automatic Speech Recognition, ASR）模型專案，專為台灣多元語言環境設計。 本模型支援 國語、台語、客語與英語，提供本地多語混合語音辨識，讓開發者與資訊服務業者可運用此開源模型進行 ASR 模型訓練、微調與發展在地化應用，以低成本、高效率進行 ASR 語音應用落地與智慧服務創新。 本專案為數位發展部數位產業署「114年數位產業跨域軟體基盤系統建置案」之實證成果之一，旨在推動台灣語音技術開源生態，協助資訊服務業者強化智慧應用能量，落實在地 AI 技術自主發展，由台灣大哥大執行與維護。"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice",
-    "video"
-   ],
-   "health": "active",
-   "agent_score": 2,
-   "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE"
-  },
-  {
    "id": "taiwanese-hokkien-tts",
    "name": "taiwanese-hokkien-tts",
    "kind": "model",
@@ -5013,7 +5544,7 @@
     "archived": false,
     "language": "Python",
     "license_detected": "MIT",
-    "description": null
+    "description": ""
    },
    "lifecycle": {
     "status": "listed",
@@ -5046,147 +5577,6 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/terry990824-arch/taiwanese-hokkien-tts"
-  },
-  {
-   "id": "liquidlilly-stack",
-   "name": "LiquidLilly-stack",
-   "kind": "framework",
-   "source": {
-    "repo": "https://github.com/mahiatlinux/LiquidLilly-stack"
-   },
-   "summary": {
-    "en": "Stack for local full-duplex speech-to-speech calls with LiquidLilly: interrupt mid-sentence or keep talking while it answers; browser client, inference and INT8 quantization (v1 experimental)",
-    "zh-TW": "本機全雙工語音通話 stack（LiquidLilly）：可中途插話、邊聽邊說；含瀏覽器用戶端、推論與 INT8 量化程式（v1 仍屬實驗性）"
-   },
-   "tasks": [
-    "voice.dialogue"
-   ],
-   "interfaces": [
-    "library",
-    "web-app"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 209,
-    "last_push": "2026-12-25",
-    "created_at": "2026-12-19",
-    "latest_release": null,
-    "archived": false,
-    "language": "Python",
-    "license_detected": "MIT",
-    "description": "Stack for local full-duplex speech-to-speech model LiquidLilly"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/mahiatlinux/LiquidLilly-stack",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice"
-   ],
-   "health": "active",
-   "agent_score": 1,
-   "url": "https://github.com/mahiatlinux/LiquidLilly-stack"
-  },
-  {
-   "id": "glassvoice",
-   "name": "Glassvoice",
-   "kind": "model",
-   "source": {
-    "repo": "https://github.com/nicholaslocascio/glassvoice",
-    "homepage": "https://glassvoice.pages.dev"
-   },
-   "summary": {
-    "en": "TTS from a 3D anatomically accurate vocal-tract simulation driven by muscles and a 3.5M-parameter neural motor network; runs locally in the browser via WebAssembly",
-    "zh-TW": "用 3D 解剖級聲道物理模擬發聲的 TTS，由肌肉與 350 萬參數神經運動網路驅動，可在瀏覽器以 WebAssembly 本機執行"
-   },
-   "tasks": [
-    "voice.tts"
-   ],
-   "interfaces": [
-    "library",
-    "web-app"
-   ],
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT",
-    "class": "permissive",
-    "commercial_use": "yes"
-   },
-   "agent": {
-    "skills": false,
-    "mcp": false
-   },
-   "github": {
-    "stars": 78,
-    "last_push": "2026-12-27",
-    "created_at": "2026-12-24",
-    "latest_release": null,
-    "archived": false,
-    "language": "Rust",
-    "license_detected": "MIT",
-    "description": "3D anatomically accurate physical human vocal tract controlled by muscles & a 3.5M-param (3.5 MB) neural motor network, running locally in WebAssembly"
-   },
-   "lifecycle": {
-    "status": "listed",
-    "since": "2026-12-28",
-    "history": [
-     {
-      "date": "2026-12-28",
-      "from": null,
-      "to": "listed",
-      "by": "@romanticamaj",
-      "reason": "Sub radar pick (2026-12-19 to 2026-12-28); Gary approved adding the recommended items (t45u)"
-     }
-    ]
-   },
-   "curation": {
-    "sources": [
-     {
-      "url": "https://github.com/nicholaslocascio/glassvoice",
-      "author": "@romanticamaj",
-      "date": "2026-12-28",
-      "evidence": "Recommended in Sub's radar candidate report for 2026-12-19 to 2026-12-28; Gary said 加 (t45u). Repo, stars and license checked via GitHub API on 2026-12-28."
-     }
-    ],
-    "verified_on": "2026-12-28"
-   },
-   "home_domain": "voice",
-   "domains": [
-    "voice"
-   ],
-   "health": "active",
-   "agent_score": 1,
-   "url": "https://github.com/nicholaslocascio/glassvoice"
   }
  ]
 }
